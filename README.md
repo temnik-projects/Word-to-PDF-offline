@@ -2,9 +2,9 @@
 **Easily convert Word to PDF offline**
 
 ## Description
-Do you work with a large number of applications and need to convert files regularly? Then this app is for you.
+An application for converting Word documents into PDF files directly on your computer. Designed for users who work with documents regularly, it offers a simple interface and intuitive controls that ensure fast and convenient user interaction without unnecessary settings.
 
-Its simple design and intuitive controls ensure a comfortable user experience.
+All conversions are performed 100% offline on your device, so your files are never uploaded to external servers and remain completely private. You can convert your documents in just a few clicks, making daily file management quick and reliable even without an internet connection.
 
 The converter supports the docx format. Full functionality requires an activated version of Microsoft Word.
 
