@@ -18,5 +18,7 @@ The converter supports the docx format. Full functionality requires an activated
 
 ## Security & VirusTotal Scan
 
-* **VirusTotal Report:** [View Scan Results](https://virustotal.com/gui/file/a6bc227c79e54b997d3878944080925c31469fe5ca7343efa8cfec75889fcd9d)
+* **VirusTotal Report:** [View Scan Results](https://virustotal.com/gui/file/a6bc227c79e54b997d3878944080925c31469fe5ca7343efa8cfec75889fcd9d) (`1/71` detections)
 * **SHA-256 Checksum:** `a6bc227c79e54b997d3878944080925c31469fe5ca7343efa8cfec75889fcd9d`
+
+> **Note on False Positives:** You may notice 1–2 detections from AI-based engines (such as *SecureAge APEX*). This is a common false positive for unsigned installers and packaged executables. All major antivirus vendors (Microsoft Defender, Kaspersky, Bitdefender, ESET, etc.) report the file as completely clean. You can always verify the source code in this repository or build the installer from scratch.
